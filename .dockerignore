@@ -1,0 +1,14 @@
+.env
+.git
+.gitignore
+.claude
+venv/
+__pycache__/
+*.pyc
+*.md
+doc/
+*.bat
+*.ps1
+*.txt
+!requirements.txt
+!data/*.txt

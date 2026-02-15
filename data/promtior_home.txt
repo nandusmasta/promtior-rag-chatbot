@@ -1,0 +1,48 @@
+Source: https://www.promtior.ai/
+Page: Homepage
+
+[Company Overview]
+Promtior is an AI consulting company that specializes in implementing cutting-edge generative AI solutions. Their tagline is "Accelerate your GenAI adoption." They boost operational efficiency in businesses with training and customized GenAI solutions, from discovery and development to implementation.
+
+Promtior helps companies achieve efficiency in operative business processes with tailored GenAI solutions. Their focus is on building human-AI collaboration.
+
+[Services Overview]
+Promtior's method to business value with Gen AI is to integrate Generative AI across all operations, to lead the digital era. Their AI systems seamlessly optimize processes and decision-making, enhancing organizations' capabilities in various areas.
+
+Promtior offers three main services:
+
+1. GenAI Product Delivery: Delivering complete GenAI solutions from ideation to implementation, including predictive analytics, intelligent automation, among others.
+
+2. GenAI Department as a Service: Boosting team performance with expert GenAI talents from LATAM, offering AI development and automation in your timezone.
+
+3. GenAI Adoption Consulting: Transforming complex data into actionable insights by connecting AI with business goals, with expertise in no-code platforms and AI automation.
+
+[Business Areas]
+Promtior helps transform businesses with Generative AI across the following areas:
+
+- Operations: Automate repetitive tasks, optimize workflow processes, reduce manual errors.
+- Technology: Auto-generate and review code, automate software testing, optimize IT resources.
+- Sales: Personalize customer communications, predict customer needs, automate lead follow-ups.
+- Legal: Quickly extract key information from documents, generate draft contracts, comparative analysis of regulations.
+- Customer Service: Provide automated and personalized responses, real-time sentiment analysis, proactive case and ticket management.
+- Finance: Predictive analysis of financial trends, automatically generate financial reports, detect fraud and anomalies.
+
+Promtior's AI acceleration systems integrate seamlessly with existing technology, optimizing processes and decision-making.
+
+[Partners]
+Promtior partners with leading technology companies including:
+- Microsoft
+- Microsoft For Startups
+- AWS (Amazon Web Services)
+- OpenAI
+
+[Key Business Results]
+- 70% productivity boosted by AI in businesses
+- 3.5x return for every $1 invested
+- 91% of leading organizations are investing in AI
+
+[Contact]
+Promtior encourages businesses to transform their operations with Gen AI, explore streamlined processes and enhanced decision-making.
+Website: https://www.promtior.ai
+LinkedIn: https://www.linkedin.com/company/promtior-ai
+Instagram: https://www.instagram.com/promtior.ai/

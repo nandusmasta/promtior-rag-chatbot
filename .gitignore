@@ -1,0 +1,36 @@
+# Environment & secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Virtual environment
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+NUL
+Thumbs.db
+.DS_Store
+
+# Temp/test files from development
+*.ps1
+*.bat
+test_*.py
+test_*.txt
+*_out.txt
+*_err.txt
+api_result.txt
+check_paths.py

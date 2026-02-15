@@ -1,0 +1,39 @@
+Source: https://www.promtior.ai/use-cases
+Page: Case Studies
+
+[Introduction]
+Promtior builds Gen AI-driven tailored solutions for companies to boost their KPIs. Below are their case studies showcasing real results achieved for clients.
+
+[Case Study: Blue Cross Blue Shield - Healthcare]
+Client: Blue Cross Blue Shield (BCBS), a leading U.S. health insurance provider with 150,000+ employees nationwide.
+
+Challenge: BCBS's call center grappled with lengthy response times due to intricate medical documentation. Agents struggled to navigate thousands of contracts, leading to consultation delays, high turnover, and customer frustration. A scalable, efficient solution was urgently needed.
+
+Solution: Promtior developed a cutting-edge AI system leveraging generative AI, vector databases, and LangChain. This innovative solution processes complex medical inquiries in under 40 seconds, providing accurate, context-aware responses and transforming call center operations.
+
+Results: The AI implementation slashed average response times by 90% - from 10 minutes to 30-60 seconds. Agent efficiency soared, enabling more inquiries handled per shift. Error rates plummeted thanks to AI-powered, precise information retrieval and comprehension.
+
+[Case Study: FAS - Forestry]
+Client: FAS, a service company for the forestry sector, specialized in creating and marketing raw materials. FAS is based on three pillars: commercial activity, logistics activity, and forestry production.
+
+Challenge: FAS needed to simplify essential operational processes, like truck tracking and digitizing delivery notes, by leveraging AI to enhance the accuracy of manual data entry and overall process efficiency. They also required training for their team in No Code tools to empower efficient management and automation.
+
+Solution: Promtior provided internal team training in automation tools and developed several automations including:
+- Truck tracking automation
+- Non-digital delivery note automation
+- Harvest data automation
+- Document management automation
+
+Results: The project delivered significant improvements in the efficiency of manual tasks, reducing time and errors. The AI-powered delivery note automation was particularly helpful in digitizing a previously manual process. The new automations allowed FAS to manage operations more efficiently and with better structure.
+
+[Case Study: Handy - Fintech]
+Client: Handy, a Uruguayan fintech founded in 2021, specializing in payment solutions for small and medium-sized businesses. Handy simplifies payment collection, allowing merchants to focus on growing their businesses. The fintech is expected to surpass 30,000 clients.
+
+Challenge: Handy needed training on Generative AI, AI-driven automation, and a lead data governance project.
+
+Solution: Promtior initiated the project by delivering training workshops for the Director team to align them with generative AI technologies. For operational teams, they facilitated hands-on workshops and one-on-one training sessions to support the implementation of AI-driven automation. Key achievements included automating multiple processes across various areas. Additionally, they managed the end-to-end data governance project, from ideation to implementation, which included successfully migrating all user accounts to a Microsoft-based system.
+
+Results: The project delivered excellent results with significant efficiency improvements in manual tasks. This saved time, reduced errors, and streamlined processes. The data governance implementation was seamless, and the feedback from the team was overwhelmingly positive. They now have a more intelligent, efficient, organized, and secure system.
+
+[Testimonial]
+Marcel Jankelevich, Channel Sales Azure at Microsoft, said about Promtior: "Companies like Promtior offer an agile approach to incorporating Artificial Intelligence. Due to their still-small structure, they can move quickly and are constantly pushing the boundaries of the technological state of the art. They provide short cycles of trial and error, allowing them to leverage technology to achieve innovative solutions to real and profound problems in a short amount of time. This type of company brings a new, more agile, and less structured way of working, which can be just as effective as that of more established companies."

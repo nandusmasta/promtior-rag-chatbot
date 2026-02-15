@@ -1,0 +1,64 @@
+Source: https://www.promtior.ai/service
+Page: Services
+
+[Services Introduction]
+Promtior is at the forefront of the Generative AI revolution, delivering cutting-edge solutions that transform businesses across industries. Their mission is to turn AI into a competitive advantage for their clients.
+
+[Benefits of Implementing AI]
+Promtior highlights four key benefits of implementing AI:
+
+1. Process Optimization: AI automates processes, reducing operational time and costs while teams can focus on strategic and creative tasks adding more value to the company.
+
+2. Advanced Personalization: AI offers highly personalized experiences by tailoring products and services to individual preferences and behaviors, boosting customer satisfaction and fostering brand loyalty.
+
+3. Enhanced Decision Making: AI analyzes large data volumes in real-time, providing accurate insights. This enables quicker and more informed decision-making, improving strategy efficiency and effectiveness.
+
+4. Continuous Innovation: AI in solutions enables new capabilities and unlocks innovative products. It opens new business opportunities and keeps companies competitive in an evolving market.
+
+[GenAI Product Delivery - Detailed]
+Promtior offers tailored solutions for demanding customers. They provide customized generative AI solutions that drive innovation, enhance operational efficiency, and create unique customer experiences, empowering business growth in the digital age.
+
+Specific capabilities include:
+- Predictive Analytics: Implement advanced predictive models that leverage generative AI to forecast trends and behaviors, empowering clients to make proactive decisions and optimizing their operations.
+- Intelligent Automation: Design and integrate smart automation systems that utilize generative AI to enhance efficiency and accuracy in processes, reducing manual effort and improving productivity across various business functions.
+- AI-Driven Chatbots: Develop specialized chatbots powered by generative AI, tailored to provide dynamic customer support, interaction, and engagement, enhancing user experience and operational responsiveness.
+- Image Processing: Offer cutting-edge visual recognition systems and image processing solutions that apply generative AI to analyze and interpret visual data, enabling applications in security, quality control, and more.
+
+[GenAI Department as a Service - Detailed]
+Promtior helps accelerate innovations with stress-free GenAI talent augmentation. They integrate top talent with digital precision, supplying high-performing teams that integrate effortlessly with internal teams, ensuring seamless collaboration.
+
+Team Composition includes:
+- Senior Consultant
+- Data Engineer
+- GenAI Engineer
+- Automation Engineer
+- Team Leader
+
+The team maximizes the potential of solutions with the ideal team composition. With their Digital Precision approach, clients gain access to a team of engineers who construct robust and tailored solutions designed to meet specific needs.
+
+[GenAI Adoption Consulting - Detailed]
+Promtior helps discover areas for improvement and opportunities in businesses with AI. As generative AI consultants, they master complexity, accelerate innovation, and help companies stand out in the market.
+
+Consulting areas include:
+- No-code Development: Empower teams to innovate and implement AI solutions without complex coding. No-code platforms facilitate rapid deployment of generative AI applications, enabling business process transformation and accelerating digital transformation.
+- Business Analysis: Leverage all data to comprehend business dynamics and make better decisions through generative AI insights.
+- GenAI: Develop generative AI intelligent systems and craft innovative business growth strategies.
+- LLMs & NLP: Utilize language models and NLP techniques to extract meaning and value from textual data, enhancing operational processes with generative AI capabilities.
+- GenAI Roadmap: Execution plan for how to adopt GenAI in sync with business goals and technical readiness.
+- GenAI COE (Center of Excellence): The GenAI Center of Excellence at Promtior is committed to advancing generative AI technologies. The center prioritizes continuous innovation, upholding the highest standards of expertise, and fostering development of state-of-the-art AI solutions.
+
+[Why Choose Promtior]
+- Overcome talent shortages and accelerate progress
+- Collaborate with GenAI experts
+- Benefit from customized solutions tailored to unique needs
+- Embrace the language of innovation with a team that understands your vision
+
+[Industry Experience]
+Promtior has extensive experience developing AI solutions for various industries:
+
+- Fintech: Automate repetitive tasks, optimize workflow processes, reduce manual errors.
+- Legal: AI processes legislation, answers questions about current legal documents accurately and quickly.
+- Bank: AI automates credit approval, analyzes data, scores risks.
+- Logistic: System automates order analysis, processes multimedia data, uploads to management systems.
+- Health: AI system assists call centers, answering specialist-level inquiries about contracts and patients.
+- Human Resources: AI system processes resumes, identifies top candidates matching job descriptions efficiently.
